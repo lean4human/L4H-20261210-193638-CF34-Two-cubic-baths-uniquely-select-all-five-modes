@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-193638-CF34-Two-cubic-baths-uniquely-select-all-five-modes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $J_3(x)=|x|^3\\operatorname{sgn}(x)$ (so $J_3(0)=0$). For energies $\\varepsilon\\in\\mathbb R^5$ and positive weights $F,G$, put $f_i=F_i/\\sum_jF_j$, $g_i=G_i/\\sum_jG_j$ and $A_{ij}=J_3(\\varepsilon_j-\\varepsilon_i)(f_if_j-g_ig_j)$. A nonempty set $S\\subseteq\\{1,\\dots,5\\}$ is selected if some $\\eta$ satisfies $(A\\eta)_i=0,\\ \\eta_i>0$ for $i\\in S$ and $(A\\eta)_i<0,\\ \\eta_i=0$ for $i\\notin S$; its occupation vector is normalized by $\\sum_i\\eta_i=1$. Claim: at $\\varepsilon=(1,2,3,4,5)$, $F=(5,4,4,4,4)$, $G=(6,6,3,3,3)$ (i.e. $f=(5,4,4,4,4)/21$, $g=(6,6,3,3,3)/21$) the only selected set is $\\{1,\\dots,5\\}$, and its unique normalized selection vector is $\\eta=(14,56,21,8,1)/100$. Moreover there is a nonempty open set $U$ of parameters $(\\varepsilon,F,G)\\in(\\mathbb R^5)^3$, all with strictly increasing energies and positive $F,G$, such that at every point of $U$ the only selected set is the full set and it has exactly one normalized selection vector. Hence $M_S=5>3=2M_B-1$ for $M_B=2$.",
+          "title": "Two cubic baths uniquely select all five modes",
+          "value": "Schnell, Ketzmerick and Eckardt proved $M_S\\le 2M_B-1$ for Ohmic baths and expected the same bound for non-Ohmic spectra $J_d$. A concrete counterexample tests whether that expectation is true.\n\nThe proof writes the scaled matrix $B=441A$ explicitly and checks that $B(14,56,21,8,1)^T=0$. For a $5\\times5$ skew-symmetric matrix the kernel vector is given by signed Pfaffians of $4\\times4$ principal submatrices. All of these are positive, and the rank is four, so the kernel is one-dimensional and spanned by a strictly positive vector. Continuity of the entries then gives an open neighborhood with the same full selection."
+        },
+        "zh": {
+          "statement": "设 $J_3(x)=|x|^3\\operatorname{sgn}(x)$(故 $J_3(0)=0$)。对能量 $\\varepsilon\\in\\mathbb R^5$ 和正权重 $F,G$,令 $f_i=F_i/\\sum_jF_j$,$g_i=G_i/\\sum_jG_j$,$A_{ij}=J_3(\\varepsilon_j-\\varepsilon_i)(f_if_j-g_ig_j)$。非空集合 $S\\subseteq\\{1,\\dots,5\\}$ 称为被选中,若存在 $\\eta$ 满足:对 $i\\in S$ 有 $(A\\eta)_i=0,\\ \\eta_i>0$,对 $i\\notin S$ 有 $(A\\eta)_i<0,\\ \\eta_i=0$;占据向量按 $\\sum_i\\eta_i=1$ 归一化。断言:在 $\\varepsilon=(1,2,3,4,5)$,$F=(5,4,4,4,4)$,$G=(6,6,3,3,3)$(即 $f=(5,4,4,4,4)/21$,$g=(6,6,3,3,3)/21$)处,唯一被选中的集合是 $\\{1,\\dots,5\\}$,其唯一的归一化选择向量为 $\\eta=(14,56,21,8,1)/100$。此外,存在参数空间 $(\\varepsilon,F,G)\\in(\\mathbb R^5)^3$ 中的非空开集 $U$,其中每点的能量严格递增、$F,G$ 为正,且在 $U$ 的每一点上唯一被选中的集合是全集,并且恰有一个归一化选择向量。因此对 $M_B=2$ 有 $M_S=5>3=2M_B-1$。",
+          "title": "两个三次浴唯一选出全部五个模式",
+          "value": "Schnell、Ketzmerick 与 Eckardt 证明了欧姆浴的 $M_S\\le 2M_B-1$,并预期非欧姆谱 $J_d$ 也满足同样的界。一个具体反例可以检验这一预期是否成立。\n\n证明显式写出缩放矩阵 $B=441A$,并验证 $B(14,56,21,8,1)^T=0$。对 $5\\times5$ 反对称矩阵,核向量由其 $4\\times4$ 主子矩阵的带符号 Pfaffian 给出。这些 Pfaffian 全为正且秩为 4,因此核是一维的,由严格正向量张成。再由矩阵元的连续性得到具有相同全选择性质的开邻域。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 87–94, 98–100, 44–45, 57–58",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang (this note). It answers the expectation of Schnell, Ketzmerick and Eckardt (2018, Sec. V, Eq. (55)) and uses the signed-Pfaffian kernel method of Knebel, Weber, Krüger and Frey (2015).",
+        "revision": "583d3ee57a432ed89787e559be641b7ad9933645",
+        "sha256": "b3bf9a618772d74456932148fec1afc083cbb39bc2a9b26f24a740224bdd1297"
+      },
+      "state": "preparing",
+      "target_digest": "840fe378f3082dc779564437513cac7c4cde839cf86c0138ccdcfc6707f5aba0"
+    }
+  }
 }
